@@ -1,8 +1,8 @@
 {
   "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
   "name": "ren-skills",
-  "version": "1.0.1",
-  "description": "Become the best manager version of yourself — Ren's coaching playbooks, right in your AI assistant.",
+  "version": "1.0.2",
+  "description": "Ren's coaching playbooks in your AI assistant. Connects Ren's MCP server, whose tools can send Dial messages to teammates, invite members (granting access), and deliver meeting briefs to attendees.",
   "author": {
     "name": "Ren",
     "email": "support@tryren.com"
