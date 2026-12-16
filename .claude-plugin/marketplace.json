@@ -10,7 +10,7 @@
     {
       "name": "ren-skills",
       "source": "./plugin",
-      "description": "Become the best manager version of yourself — Ren's coaching playbooks, right in your AI assistant."
+      "description": "Ren's coaching playbooks in your AI assistant. Connects Ren's MCP server, whose tools can send Dial messages to teammates, invite members (granting access), and deliver meeting briefs to attendees."
     }
   ]
 }
